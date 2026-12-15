@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="248" viewBox="0 0 800 248" role="img" aria-label="Cooper519 电子纸风格 GitHub Profile 概览卡片">
+  <defs>
+    <pattern id="eink-halftone-6" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#f5f3ea" />
+      <circle cx="3" cy="3" r="1" fill="#555750" />
+    </pattern>
+  </defs>
+
+  <!-- 暖纸底与直角边框。 -->
+  <rect x="0.5" y="0.5" width="799" height="247" fill="#f5f3ea" stroke="#20211e" stroke-width="1" />
+
+  <!-- 顶栏保留数据快照日期。 -->
+  <rect x="1" y="1" width="798" height="34" fill="#e6e4da" />
+  <line x1="1" y1="35" x2="799" y2="35" stroke="#bab9b0" stroke-width="1" />
+  <text x="20" y="22" fill="#20211e" font-family="'Public Sans', 'Inter', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="0.7">GITHUB PROFILE SHEET · COOPER519</text>
+  <rect x="612" y="12" width="8" height="8" fill="#20211e" />
+  <text x="626" y="21" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">静态快照 · 2026-12-15</text>
+
+  <!-- 左侧项目概览与右侧统计分栏。 -->
+  <line x1="480" y1="35" x2="480" y2="216" stroke="#bab9b0" stroke-width="1" />
+
+  <!-- 左栏项目概览。 -->
+  <text x="20" y="62" fill="#555750" font-family="'Public Sans', 'Inter', system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">PROFILE</text>
+  <text x="20" y="102" fill="#20211e" font-family="'Public Sans', 'Inter', system-ui, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.7">Cooper519</text>
+  <text x="20" y="130" fill="#20211e" font-family="'Public Sans', 'Inter', system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400">IELTS Helper 相关项目</text>
+  <text x="20" y="152" fill="#555750" font-family="'Public Sans', 'Inter', system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400">Obsidian 插件、发行包与 C/C++ 网络库学习代码</text>
+
+  <!-- 保留快照中的活跃状态，使用形状与文字共同标识。 -->
+  <rect x="20" y="172" width="90" height="26" fill="#e6e4da" stroke="#20211e" stroke-width="1" />
+  <rect x="30" y="181" width="8" height="8" fill="#20211e" />
+  <text x="44" y="189" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="11" font-weight="600">近期活跃</text>
+
+  <!-- 右侧保留原有的四格统计。 -->
+  <line x1="640" y1="35" x2="640" y2="216" stroke="#bab9b0" stroke-width="1" />
+  <line x1="480" y1="126" x2="799" y2="126" stroke="#bab9b0" stroke-width="1" />
+
+  <!-- 公开仓库数，不含当前主页仓库。 -->
+  <text x="496" y="58" fill="#555750" font-family="'Public Sans', system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">公开仓库</text>
+  <text x="496" y="92" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="600">14</text>
+  <text x="530" y="92" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="12">项</text>
+  <text x="496" y="112" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="11">6 原创 · 8 Fork</text>
+
+  <!-- 贡献次数采用 GitHub 贡献页口径，不等于 commit 数。 -->
+  <text x="656" y="58" fill="#555750" font-family="'Public Sans', system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">近一年公开贡献</text>
+  <text x="656" y="92" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="600">62</text>
+  <text x="690" y="92" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="12">次</text>
+  <text x="656" y="112" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="11">22 活跃日 · 公开</text>
+
+  <!-- 标星收藏仓库数。 -->
+  <text x="496" y="148" fill="#555750" font-family="'Public Sans', system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">标星收藏</text>
+  <text x="496" y="182" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="600">9</text>
+  <text x="516" y="182" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="12">项</text>
+  <text x="496" y="202" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Starred Repos</text>
+
+  <!-- 单日贡献峰值。 -->
+  <text x="656" y="148" fill="#555750" font-family="'Public Sans', system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" letter-spacing="0.6">单日峰值</text>
+  <text x="656" y="182" fill="#20211e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="600">10</text>
+  <text x="690" y="182" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="12">次/日</text>
+  <text x="656" y="202" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">2026-08-19</text>
+
+  <!-- 点阵只用于分隔带，不叠加文字。 -->
+  <line x1="1" y1="216" x2="799" y2="216" stroke="#bab9b0" stroke-width="1" />
+  <rect x="1" y="217" width="798" height="10" fill="url(#eink-halftone-6)" />
+  <line x1="1" y1="227" x2="799" y2="227" stroke="#bab9b0" stroke-width="1" />
+
+  <!-- 数据来源与快照范围。 -->
+  <text x="20" y="241" fill="#555750" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="10">数据来源：GitHub API 与公开贡献页 · 2026-12-15 快照 · 不含本主页仓库</text>
+</svg>
