@@ -12,7 +12,8 @@
 
 ### 01 · About Me
 
-Here is Cooper! Tag: C/C++ , vibe coding , ubuntu
+<p>Here is Cooper! Tag: C/C++ , vibe coding , ubuntu </p>
+
 ---
 
 ### 02 · REPOSITORIES
